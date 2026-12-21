@@ -1,7 +1,7 @@
 
 import java.util.*;
 
-public class EmailRegistration {
+public class EmailRegisteration {
     public static void main(String[] args) {
 
         Set<String> emails = new HashSet<>();
